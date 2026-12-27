@@ -18,8 +18,6 @@ The system uses machine learning techniques (Isolation Forest) to identify unusu
 ## Project Links
 - **Website:** https://anomaly-detection-linux.github.io/  
 - **Website Repository:** https://github.com/Anomaly-Detection-Linux/anomaly-detection-linux.github.io 
-- **Final Report (PDF):** [add pdf link]  
-- **Final Presentation Video:**   [add video link]
 
 ## Technologies Used
 - Python  
